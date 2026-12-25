@@ -47,6 +47,7 @@ A curated list of amazingly awesome tools, papers, articles, and communities foc
 1. [probascope](https://github.com/moudrkat/probascope) - Android app that runs a decision model on the phone and shows where in the layers its answer formed.
 1. [Every Other Token](https://github.com/Mattbusel/Every-Other-Token) - Rust CLI and web UI that shows each streamed token's confidence, perplexity and top alternatives from logprobs (OpenAI, OpenRouter, Ollama or an exact local model), with occlusion attribution of prompt words.
 1. [tealeaves](https://github.com/vatsarishabh22/tealeaves) - Checks whether a probing result ("layer X encodes Y") beats the same probe on randomized copies of the model, with a Monte-Carlo p-value, a correction across layers and a verdict per layer (`pip install tealeaves`).
+1. [First Weights](https://github.com/nazeeh111/First-Weights) - Browser lab that trains a small transformer, rewinds to the first disagreement between two runs, changes a single update, and replays both histories.
 
 ---
 
